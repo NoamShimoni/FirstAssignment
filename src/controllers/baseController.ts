@@ -22,6 +22,17 @@ class BaseController<T> {
       res.status(500).send(`An error occurred while creating data`);
     }
   }
+
+  async getAll(_req: Request, res: Response) {
+    try {
+      const data = await this.model.find();
+
+      res.send(data);
+    } catch (error) {
+      console.error("An error occurred while getting all data: ", error);
+      res.status(500).send("An error occurred while getting all data");
+    }
+  }
 }
 
 export default BaseController;

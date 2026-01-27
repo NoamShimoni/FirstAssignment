@@ -8,3 +8,7 @@ Content-Type: application/json
     "description": "A fun family trip to the beach.",
     "sender": "123"
 }
+
+###
+
+GET http://localhost:3000/post
